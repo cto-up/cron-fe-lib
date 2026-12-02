@@ -14,7 +14,7 @@ export default {
       lastRegisteredAt: "Ultima registrazione",
       isEnabled: "Abilitato",
       isLongRunning: "Lunga esecuzione",
-      tenantId: "ID tenant",
+      tenantId: "ID organizzazione",
       instanceId: "ID istanza",
       createdAt: "Creato il",
       updatedAt: "Aggiornato il",

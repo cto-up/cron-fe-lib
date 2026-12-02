@@ -14,7 +14,7 @@ export default {
       lastRegisteredAt: "Último registo em",
       isEnabled: "Ativada",
       isLongRunning: "De execução prolongada",
-      tenantId: "ID do inquilino",
+      tenantId: "ID da organização",
       instanceId: "ID da instância",
       createdAt: "Criada em",
       updatedAt: "Atualizada em",

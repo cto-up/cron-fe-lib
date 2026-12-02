@@ -14,7 +14,7 @@ export default {
       lastRegisteredAt: "Last Registered At",
       isEnabled: "Is Enabled",
       isLongRunning: "Is Long Running",
-      tenantId: "Tenant ID",
+      tenantId: "Organization ID",
       instanceId: "Instance ID",
       createdAt: "Created At",
       updatedAt: "Updated At",

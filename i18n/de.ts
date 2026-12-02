@@ -14,7 +14,7 @@ export default {
       lastRegisteredAt: "Zuletzt registriert am",
       isEnabled: "Aktiviert",
       isLongRunning: "Langläufig",
-      tenantId: "Mandanten-ID",
+      tenantId: "Organisations-ID",
       instanceId: "Instanz-ID",
       createdAt: "Erstellt am",
       updatedAt: "Aktualisiert am",
